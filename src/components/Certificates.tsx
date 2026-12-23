@@ -16,6 +16,12 @@ const certificates = [
         badge: "Verified ✔",
     },
     {
+        title: "AI Fluncy ",
+        issuer: "Claude Academy",
+        image: "/c13.png",
+        badge: "Verified ✔",
+    },
+    {
         title: "Master ChatGPT",
         issuer: "UniAthena",
         image: "/c1.png",
@@ -25,6 +31,12 @@ const certificates = [
         title: "Claude 101",
         issuer: "Anthropic",
         image: "/c9.png",
+        badge: "Verified ✔",
+    },
+    {
+        title: "Generative AI Literacy",
+        issuer: "Simplilearn",
+        image: "/c12.png",
         badge: "Verified ✔",
     },
     {

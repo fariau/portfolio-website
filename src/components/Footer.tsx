@@ -33,7 +33,7 @@ const Footer = () => {
             <p className="text-xl font-bold text-zinc-100 tracking-tight">
               Faria <span className="bg-gradient-to-r from-brand-400 to-brand-300 bg-clip-text text-transparent">Usman</span>
             </p>
-            <p className="text-zinc-500 text-sm mt-1">AI Engineer & Agentic AI Developer</p>
+            <p className="text-zinc-500 text-sm mt-1"> AI and Software Developer</p>
           </motion.div>
 
           {/* Nav links */}

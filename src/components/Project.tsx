@@ -71,7 +71,7 @@ const projects: ProjectType[] = [
   { id: 53, title: "Humanoid Robotic Book", img: "/project-53.png", link: "https://fariau.github.io/Humanoid-Robotic-Book/", category: "cli" },
   { id: 54, title: "Rock Paper Scissors", img: "/project-54.png", link: "https://rock-paper-scissors-orpin-alpha.vercel.app/", category: "html-css" },
   { id: 55, title: "Tic Tac Toe", img: "/project-55.png", link: "https://tic-tac-toe-sable-zeta-29.vercel.app/", category: "html-css" },
-  { id: 56, title: "EduFlow — E-Learning Platform", img: "/project-56.png", link: "https://e-learning-app-new.vercel.app/", category: "nextjs"},
+  { id: 56, title: "EduFlow — E-Learning Platform", img: "/project-56.png", link: "https://e-learning-app-new.vercel.app/", category: "nextjs" },
   { id: 57, title: "Drawing-app", img: "/project-57.png", link: "https://drawing-app-iota-five.vercel.app/", category: "html-css" },
   { id: 58, title: "Typescript-45-Question", img: "/project-58.png", link: "https://github.com/fariau/typescript-45-question", category: "typescript" },
   { id: 59, title: "Simple-ATM", img: "/project-59.png", link: "https://github.com/fariau/simple-ATM", category: "typescript" },
@@ -83,7 +83,17 @@ const projects: ProjectType[] = [
   { id: 65, title: "Component Library", img: "/project-65.png", link: "https://task-5-component-library.vercel.app/", category: "Internship" },
   { id: 66, title: "Real-Time Notification Dashboard", img: "/project-66.png", link: "https://task-6-real-time-ui.vercel.app/", category: "Internship" },
   { id: 67, title: "Final Dashboard", img: "/project-67.png", link: "https://final-dashboard-inky.vercel.app/", category: "Internship" },
-
+  { id: 68, title: "Dice Roller", img: "/project-68.png", link: "https://dice-roller-cli.streamlit.app/", category: "python" },
+  { id: 69, title: "My ToDo List", img: "/p1 decode.png", link: "https://decodelabs-internship-task1.streamlit.app/", category: "Internship" },
+  { id: 70, title: "Expense Tracker", img: "/p2 decode.png", link: "https://decodelabs-internship-task2.streamlit.app/", category: "Internship" },
+  { id: 71, title: "Password Generator", img: "/p3 decode.png", link: "https://decodelabs-internship-task3.streamlit.app/", category: "Internship" },
+  { id: 72, title: "Quiz Cards", img: "/p4 decode.png", link: "https://decodelabs-internship-task4.streamlit.app/", category: "Internship" },
+  { id: 73, title: "Quote Generator", img: "/project 3 codealpha.png", link: "https://code-alpha-internship-three.vercel.app/", category: "Internship" },
+  { id: 74, title: "Fitness Tracker", img: "/project 4 codealpha.png", link: "https://code-alpha-internship-cjxo.vercel.app/", category: "Internship" },
+  { id: 75, title: "Language app", img: "/project 1 codealpha.png", link: "https://code-alpha-internship-6f62.vercel.app/", category: "Internship" },
+  { id: 76, title: "Flashcards", img: "/project 2 codealpha.png", link: "https://flashcard-quiz-app-flame.vercel.app/", category: "Internship" },
+  { id: 77, title: "Booking App", img: "/project 1 softgrow.png", link: "https://soft-grow-tech-intership-ak3k.vercel.app/", category: "Internship" },
+  { id: 78, title: "Book Store", img: "/project 2 softgrow.png", link: "https://soft-grow-tech-intership.vercel.app/", category: "Internship" }
 ];
 
 const StackedSection = ({

@@ -26,7 +26,7 @@ const Hero = () => {
               </h1>
 
               <p className="text-xl md:text-2xl text-brand-400 font-medium tracking-wide">
-                AI Engineer & Agentic AI Developer
+                AI and Software Developer
               </p>
             </div>
 

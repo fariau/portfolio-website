@@ -71,7 +71,7 @@ const About = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.1 }}
           >
-            I&apos;m an <span className="text-zinc-200 font-medium">AI Engineer & Agentic AI Developer</span>, building{" "}
+            I&apos;m an <span className="text-zinc-200 font-medium"> AI and Software Developer</span>, building{" "}
             <span className="text-brand-300 font-medium">AI Agents</span> and{" "}
             <span className="text-brand-300 font-medium">Agentic AI</span> systems on the OpenAI API,
             with automation workflows backed by strong prompt engineering.
